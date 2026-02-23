@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora Financeira</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Calculadora</h1>
+    </header>
+
+    <section class="calc">
+      <div class="display">
+        <div id="history" class="history" aria-live="polite"></div>
+        <input id="screen" class="screen" inputmode="decimal" autocomplete="off" />
+      </div>
+
+      <div class="keys">
+        <button class="btn ghost" data-action="clear">C</button>
+        <button class="btn ghost" data-action="back">⌫</button>
+        <button class="btn ghost" data-action="sign">±</button>
+        <button class="btn op" data-op="/">÷</button>
+
+        <button class="btn" data-digit="7">7</button>
+        <button class="btn" data-digit="8">8</button>
+        <button class="btn" data-digit="9">9</button>
+        <button class="btn op" data-op="*">×</button>
+
+        <button class="btn" data-digit="4">4</button>
+        <button class="btn" data-digit="5">5</button>
+        <button class="btn" data-digit="6">6</button>
+        <button class="btn op" data-op="-">−</button>
+
+        <button class="btn" data-digit="1">1</button>
+        <button class="btn" data-digit="2">2</button>
+        <button class="btn" data-digit="3">3</button>
+        <button class="btn op" data-op="+">+</button>
+
+        <button class="btn wide" data-digit="0">0</button>
+        <button class="btn" data-action="comma">,</button>
+        <button class="btn equals" data-action="equals">=</button>
+      </div>
+
+      
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
